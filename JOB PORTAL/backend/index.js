@@ -25,7 +25,11 @@ dotenv.config();
 const app = express();
 const server = createServer(app);
 
+<<<<<<< HEAD
 const allowedOrigin =process.env.FRONTEND_URL || "http://localhost:5173";
+=======
+const allowedOrigin = "https://project-1-e7ds.onrender.com";
+>>>>>>> c529897f21c42daf5f244f51b0ffe2210063796d
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
