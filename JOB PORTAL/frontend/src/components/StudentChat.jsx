@@ -38,7 +38,7 @@ const StudentChat = () => {
         {applications.map((application) => (
           <article
             key={application._id}
-            className="flex items-center justify-between rounded border p-4"
+            className="flex flex-col gap-3 rounded border p-4 sm:flex-row sm:items-center sm:justify-between"
           >
             <div>
               <h3 className="font-semibold">
@@ -52,7 +52,7 @@ const StudentChat = () => {
             <button
               type="button"
               onClick={() => setSelectedApplication(application)}
-              className="rounded bg-blue-600 px-3 py-2 text-white"
+              className="w-full rounded bg-blue-600 px-3 py-2 text-white sm:w-auto"
             >
               Message recruiter
             </button>

@@ -27,12 +27,12 @@ const Navbar = () => {
   return (
 
     <div className='bg-white'>
-      <div className='flex items-center justify-between max-w-7xl h-16'>
-        <div className='ml-10'>
+      <div className='mx-auto flex min-h-16 w-full max-w-7xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8'>
+        <div className='shrink-0'>
           <h1 className='text-2xl font-bold'>Job<span className='text-[#f83002]'>Portal</span></h1>
         </div>
-        <div className='flex items-center gap-12'>
-          <ul className='flex font-medium items-center gap-5'>
+        <div className='flex flex-wrap items-center justify-between gap-3 sm:gap-6 lg:gap-12'>
+          <ul className='flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-medium sm:gap-5 sm:text-base'>
             {
               user && user.role == 'recruiter' ? (
                 <>
@@ -48,7 +48,7 @@ const Navbar = () => {
               )
             }
           </ul>
-          {!user ? (<div className='flex items-center gap-2'>
+          {!user ? (<div className='flex shrink-0 items-center gap-2'>
             <Link to="/login"><Button variant='outline'>LogIn</Button></Link>
             <Link to="/signup"><Button className="bg-[#6A38C2] hover:bg-[#5b30a6]">SignUp</Button></Link>
           </div>) : (
@@ -58,7 +58,7 @@ const Navbar = () => {
                   <AvatarImage src={user?.profile?.profilePhoto} alt="@shadcn" ></AvatarImage>
                 </Avatar>
               </PopoverTrigger>
-              <PopoverContent className="w-80">
+              <PopoverContent className="w-72 max-w-[calc(100vw-2rem)] sm:w-80">
                 <div>
                   <div className='flex gap-4 space-y-2'>
                     <Avatar className="cursor-pointer">

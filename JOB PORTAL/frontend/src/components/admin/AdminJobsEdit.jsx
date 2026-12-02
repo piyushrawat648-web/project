@@ -133,7 +133,7 @@ const AdminJobsEdit = () => {
         <div>
             <Navbar />
 
-            <div className='flex items-center justify-center w-screen my-5'>
+            <div className='my-5 flex w-full items-center justify-center px-4'>
                 {fetching ? (
                     <div className='flex items-center gap-2'>
                         <Loader2 className='h-4 w-4 animate-spin' />
@@ -153,11 +153,11 @@ const AdminJobsEdit = () => {
                 ) : (
                     <form
                         onSubmit={submitHandler}
-                        className='p-8 max-w-4xl border border-gray-200 shadow-lg rounded-md'
+                        className='w-full max-w-4xl rounded-md border border-gray-200 p-4 shadow-lg sm:p-8'
                     >
                         <h1 className='font-bold text-xl mb-4'>Edit Job</h1>
 
-                        <div className='grid grid-cols-2 gap-2'>
+                        <div className='grid grid-cols-1 gap-3 sm:grid-cols-2'>
                             <div>
                                 <Label htmlFor="title">Title</Label>
                                 <Input

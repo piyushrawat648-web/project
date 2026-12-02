@@ -72,16 +72,16 @@ useEffect(() => {
   return (
     <div>
       <Navbar />
-      <div className='max-w-xl mx-auto my-10'>
+      <div className='mx-auto my-6 w-full max-w-xl px-4 sm:my-10 sm:px-6'>
         <form onSubmit={submitHandler}>
-          <div className='flex items-center gap-5 p-8'>
+          <div className='flex items-center gap-3 py-4 sm:gap-5 sm:p-8'>
             <Button onClick={() => navigate("/admin/companies")} className="flex items-center gap-2 text-gray-500 font-semibold" variant='outline'>
               <ArrowLeft />
               <span>Back</span>
             </Button>
             <h1 className='font-bold text-xl'>Company Setup</h1>
           </div>
-          <div className='grid grid-cols-2 gap-4'>
+          <div className='grid grid-cols-1 gap-4 sm:grid-cols-2'>
             <div>
               <Label>Company Name</Label>
               <Input type="text"

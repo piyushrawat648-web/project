@@ -32,19 +32,19 @@ const CompanyCreate = () => {
     return (
         <div>
             <Navbar />
-            <div className='max-w-4xl mx-auto'>
+            <div className='mx-auto w-full max-w-4xl px-4 sm:px-6 lg:px-8'>
                 <div className='my-10'>
-                    <h1 className='font-bold text-2xl'>Your Company Name</h1>
+                    <h1 className='text-2xl font-bold'>Your Company Name</h1>
                     <p className='text-gray-500'>What would you like to give your company name? you can change this later</p>
                 </div>
                 <Label>Company Name</Label>
                 <Input type="text" className="my-2" placeholder="JobHunt,Microsoft etc."
                     onChange={(e) => setCompanyName(e.target.value)}
                 />
-                <div className='flex-items-center gap-2 my-10'>
-                    <Button variant='outline' className="border border-gray-200"
+                <div className='my-10 flex flex-col gap-2 sm:flex-row sm:items-center'>
+                    <Button variant='outline' className="w-full border border-gray-200 sm:w-auto"
                         onClick={() => navigate("/admin/companies")}>Cancel</Button>
-                    <Button className="bg-black text-white" onClick={registerNewCompany}>Continue</Button>
+                    <Button className="w-full bg-black text-white sm:w-auto" onClick={registerNewCompany}>Continue</Button>
                 </div>
             </div>
         </div>

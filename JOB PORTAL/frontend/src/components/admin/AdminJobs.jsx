@@ -21,14 +21,14 @@ import { setSearchJobByText } from '@/redux/jobSlice'
   return (
     <div>
       <Navbar />
-      <div className='max-w-6xl mx-auto my-10'>
-        <div className='flex items-center justify-between my-5'>
+      <div className='mx-auto my-6 max-w-6xl px-4 sm:my-10 sm:px-6 lg:px-8'>
+        <div className='my-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between'>
           <Input
-            className="w-fit"
+            className="w-full sm:max-w-xs"
             placeholder="Filter by name, role"
             onChange={(e) => setInput(e.target.value)}
           />
-          <Button onClick={() => navigate("/admin/jobs/create")} className="bg-black text-white">New Jobs</Button>
+          <Button onClick={() => navigate("/admin/jobs/create")} className="w-full bg-black text-white sm:w-auto">New Jobs</Button>
         </div>
         <AdminJobsTable />
       </div>

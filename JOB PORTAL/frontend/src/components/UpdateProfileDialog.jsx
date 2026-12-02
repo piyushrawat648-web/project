@@ -63,7 +63,7 @@ const UpdateProfileDialog = ({ open, setOpen }) => {
     return (
         <div>
             <Dialog open={open} onOpenChange={setOpen}>
-                <DialogContent className="sm:max-w-106.25">
+                <DialogContent className="max-h-[90vh] overflow-y-auto sm:max-w-106.25">
                     <DialogHeader>
                         <DialogTitle>
                             Update Profile
@@ -71,34 +71,34 @@ const UpdateProfileDialog = ({ open, setOpen }) => {
                     </DialogHeader>
                     <form onSubmit={submitHandler}>
                         <div className='grid gap-4 py-4'>
-                            <div className='grid grid-cols-4 items-center gap-4'>
-                                <Label htmlFor="fullName" className="text-right">Name</Label>
-                                <Input id="fullName" className="col-span-3" name="fullName" value={input.fullName}
+                            <div className='grid grid-cols-1 items-center gap-2 sm:grid-cols-4 sm:gap-4'>
+                                <Label htmlFor="fullName" className="sm:text-right">Name</Label>
+                                <Input id="fullName" className="sm:col-span-3" name="fullName" value={input.fullName}
                                     onChange={changeEventHandler} />
                             </div>
-                            <div className='grid grid-cols-4 items-center gap-4'>
-                                <Label htmlFor="email" className="text-right">Email</Label>
-                                <Input id="email" className="col-span-3" name="email" type="email" value={input.email}
+                            <div className='grid grid-cols-1 items-center gap-2 sm:grid-cols-4 sm:gap-4'>
+                                <Label htmlFor="email" className="sm:text-right">Email</Label>
+                                <Input id="email" className="sm:col-span-3" name="email" type="email" value={input.email}
                                     onChange={changeEventHandler} />
                             </div>
-                            <div className='grid grid-cols-4 items-center gap-4'>
-                                <Label htmlFor="phoneNumber" className="text-right">Number</Label>
-                                <Input id="phoneNumber" className="col-span-3" name="phoneNumber" value={input.phoneNumber}
+                            <div className='grid grid-cols-1 items-center gap-2 sm:grid-cols-4 sm:gap-4'>
+                                <Label htmlFor="phoneNumber" className="sm:text-right">Number</Label>
+                                <Input id="phoneNumber" className="sm:col-span-3" name="phoneNumber" value={input.phoneNumber}
                                     onChange={changeEventHandler} />
                             </div>
-                            <div className='grid grid-cols-4 items-center gap-4'>
-                                <Label htmlFor="bio" className="text-right">Bio</Label>
-                                <Input id="bio" className="col-span-3" name="bio" value={input.bio}
+                            <div className='grid grid-cols-1 items-center gap-2 sm:grid-cols-4 sm:gap-4'>
+                                <Label htmlFor="bio" className="sm:text-right">Bio</Label>
+                                <Input id="bio" className="sm:col-span-3" name="bio" value={input.bio}
                                     onChange={changeEventHandler} />
                             </div>
-                            <div className='grid grid-cols-4 items-center gap-4'>
-                                <Label htmlFor="skills" className="text-right">Skills</Label>
-                                <Input id="skills" className="col-span-3" name="skills" value={input.skills}
+                            <div className='grid grid-cols-1 items-center gap-2 sm:grid-cols-4 sm:gap-4'>
+                                <Label htmlFor="skills" className="sm:text-right">Skills</Label>
+                                <Input id="skills" className="sm:col-span-3" name="skills" value={input.skills}
                                     onChange={changeEventHandler} />
                             </div>
-                            <div className='grid grid-cols-4 items-center gap-4'>
-                                <Label htmlFor="file" className="text-right">Resume</Label>
-                                <Input id="file" className="col-span-3" name="file" type="file"
+                            <div className='grid grid-cols-1 items-center gap-2 sm:grid-cols-4 sm:gap-4'>
+                                <Label htmlFor="file" className="sm:text-right">Resume</Label>
+                                <Input id="file" className="sm:col-span-3" name="file" type="file"
                                     accept='application/pdf' onChange={fileChangeHandler} 
                                      />
                             </div>

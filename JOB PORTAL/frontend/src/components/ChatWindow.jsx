@@ -107,10 +107,10 @@ const ChatWindow = ({ applicationId, title, onClose }) => {
   };
 
   return (
-    <section className="fixed bottom-4 right-4 z-50 flex h-120 w-90 max-w-[calc(100vw-2rem)] flex-col rounded-lg border bg-white shadow-xl">
+    <section className="fixed bottom-4 right-4 z-50 flex h-120 max-h-[calc(100dvh-2rem)] w-90 max-w-[calc(100vw-2rem)] flex-col rounded-lg border bg-white shadow-xl">
       <header className="flex items-center justify-between border-b p-3">
         <div>
-          <h2 className="font-semibold">{title || "Application chat"}</h2>
+          <h2 className="break-words font-semibold">{title || "Application chat"}</h2>
           <p className="text-xs text-gray-500">
             {connected ? "Connected" : "Connecting..."}
           </p>

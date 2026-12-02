@@ -18,16 +18,16 @@ const Profile = () => {
     return (
         <div  >
             <Navbar />
-            <div className='max-w-4xl mx-auto bg-white border border-gray-200 rounded-2xl  my-5 p-8'>
-                <div className='flex justify-between'>
-                    <div className='flex items-center gap-4'>
-                        <Avatar className="h-24 w-24">
+            <div className='mx-auto my-5 max-w-4xl rounded-2xl border border-gray-200 bg-white p-4 sm:p-8'>
+                <div className='flex flex-col justify-between gap-4 sm:flex-row'>
+                    <div className='flex min-w-0 items-center gap-4'>
+                        <Avatar className="h-16 w-16 shrink-0 sm:h-24 sm:w-24">
                             <AvatarImage src={user?.profile?.profilePhoto}
                                 alt="profile" />
                         </Avatar>
                         <div>
-                            <h1 className='font-medium text-xl'>{user?.fullName}</h1>
-                            <p>{user?.profile?.bio}</p>
+                            <h1 className='break-words text-xl font-medium'>{user?.fullName}</h1>
+                            <p className='break-words'>{user?.profile?.bio}</p>
                         </div>
                     </div>
                     <Button variant='outline' 
@@ -47,7 +47,7 @@ const Profile = () => {
                 </div>
                 <div className='my-5'>
                     <h1>Skills</h1>
-                    <div className='flex items-center gap-1'>
+                    <div className='flex flex-wrap items-center gap-1'>
                         {
                             user?.profile?.skills.length != 0 ? user?.profile?.skills.map((item, index) => <Badge
                              className="bg-black text-white" key={index}>{item}</Badge>) : 
@@ -58,14 +58,14 @@ const Profile = () => {
                 <div className='grid w-full max-w-sm items-center gap-1.5'>
                     <Label className="text-md font-bold">Resume</Label>
                     {
-                        isResume ? <a className='text-blue-500 w-full hove:underline cursor-pointer' target='blank' href={user?.profile?.resume}
+                        isResume ? <a className='w-full break-all text-blue-500 hover:underline' target='blank' href={user?.profile?.resume}
                         >{user?.profile?.resumeOriginalName}</a> :
                             <span>NA</span>
                     }
                 </div>
             </div>
-            <div className='max-w-4xl mx-auto bg-white rounded-2xl'>
-                <h1 className='font-bold text-lg my-5'>Applied Jobs</h1>
+            <div className='mx-auto max-w-4xl rounded-2xl bg-white px-4 sm:px-0'>
+                <h1 className='my-5 text-lg font-bold'>Applied Jobs</h1>
                 <AppliedJobTable />
             </div>
             <UpdateProfileDialog open={open} setOpen={setOpen} />
