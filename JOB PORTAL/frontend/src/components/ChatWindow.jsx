@@ -2,8 +2,10 @@ import { useEffect, useRef, useState } from "react";
 import axios from "axios";
 import { io } from "socket.io-client";
 
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || "http://localhost:8000";
-const CHAT_API_URL = "http://localhost:8000/api/chat";
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || API_BASE_URL;
+const CHAT_API_URL = `${API_BASE_URL}/api/chat`;
 
 const mergeMessages = (previous, incoming) => {
   const messagesById = new Map();
