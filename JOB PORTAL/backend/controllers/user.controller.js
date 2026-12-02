@@ -72,11 +72,15 @@ export const login = async (req, res) => {
             profile: user.profile
         }
         return res.status(200).cookie("token", token, {
-  maxAge: 7 * 24 * 60 * 60 * 1000,
-  httpOnly: true,
+            maxAge: 7 * 24 * 60 * 60 * 1000,
+            httpOnly: true,
             secure: true,
-  sameSite: "none",
-})
+            sameSite: "none",
+        }).json({
+            message: `Welcome Back ${user.fullName}`,
+            user,
+            success: true
+        });
     } catch (error) {
         return res.status(500).json({ message: `login error ${error}` })
     }
